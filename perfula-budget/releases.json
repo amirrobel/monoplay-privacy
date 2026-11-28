@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "bundleId": "com.amirrobel.otterbudget",
+  "ios": {
+    "version": "1.3.0",
+    "availableToAll": true
+  },
+  "android": null
+}
