@@ -1,6 +1,6 @@
 # Perfula Budget — Privacy Policy
 
-**Effective date: November 3, 2026**
+**Effective date: November 28, 2026**
 
 This Privacy Policy describes how **Perfula Budget: Money Planner** (the “App”) handles information. The App is provided by the developer identified as the seller on its App Store listing (“we,” “us,” “our”).
 
@@ -27,7 +27,9 @@ See [RevenueCat’s Privacy Policy](https://www.revenuecat.com/privacy/). Apple 
 
 ## 4. Advertising, analytics, and sharing
 
-We do not sell your personal information. We do not share your locally stored budgeting entries with advertisers or use them for targeted advertising. The current App does not include a separate third-party advertising or product analytics SDK.
+We do not sell personal data or use budgeting entries for advertising. We use Mixpanel to understand onboarding and subscription conversion. Mixpanel receives a pseudonymous identifier, screen views and actions, language, selected currency, approximate country, device and app information. RevenueCat sends subscription and trial events and purchase amounts to Mixpanel. We do not send your name, income, budget entries or signature to Mixpanel, and do not record your screen. Data is stored in Mixpanel's EU region. You can request access or deletion through the privacy contact below.
+
+See [Mixpanel’s Privacy Policy](https://mixpanel.com/legal/privacy-policy/).
 
 Purchase-related and technical information may be shared with the store and RevenueCat to operate subscriptions. We may disclose information when required by law, limited to the information available to us.
 
