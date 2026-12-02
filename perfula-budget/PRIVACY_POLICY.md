@@ -1,6 +1,6 @@
 # Perfula Budget — Privacy Policy
 
-**Effective date: November 28, 2026**
+**Effective date: December 2, 2026**
 
 This Privacy Policy describes how **Perfula Budget: Money Planner** (the “App”) handles information. The App is provided by the developer identified as the seller on its App Store listing (“we,” “us,” “our”).
 
@@ -17,6 +17,12 @@ If subscriptions are offered in your version of the App, purchases and billing a
 The App integrates **RevenueCat** to manage subscription access. When enabled, RevenueCat may process a pseudonymous App User ID, subscription status and purchase history, store receipts or purchase tokens, device and operating-system details, and related technical information needed to validate purchases and restore access. This information is used to provide subscriptions, prevent fraud and support customers; RevenueCat does not need your budgeting entries for purchase verification.
 
 See [RevenueCat’s Privacy Policy](https://www.revenuecat.com/privacy/). Apple and Google also process purchase data under their own privacy policies. **Deleting the App does not cancel an active subscription.** You can manage or cancel subscriptions through your store account.
+
+### Refund reviews and Adapty Refund Saver
+
+We use Adapty Refund Saver to respond to store refund reviews. For Apple, shared data may include pseudonymous account and purchase identifiers, purchase and refund history and totals, trial and purchase-use status, time since installation and app usage time. Apple decides the outcome; these data may affect its decision. Budget entries are not shared for this purpose. In versions with the consent control, sharing is optional: allow or refuse after payment, or change or withdraw consent in Settings. Refusal does not affect paid access. Contact monoplay.app@gmail.com if your version has no control. Withdrawal applies to future sharing, not information already sent. Google Play chargeback reviews are handled through Adapty separately.
+
+Adapty processes the purchase and usage information described above on our behalf. See [Adapty’s Privacy Policy](https://adapty.io/privacy/) and [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/). Your consent choice is stored with your purchase identity and sent to Adapty; an internet connection is needed to apply a change. A failed change is retried when the app reconnects.
 
 ## 3. Why information is used
 
